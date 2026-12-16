@@ -1,0 +1,11 @@
+.git
+.gitignore
+node_modules
+**/node_modules
+frontend/dist
+.env
+**/.env
+*.docx
+*.pdf
+database
+README.md
